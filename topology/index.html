@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script type="module" src="src/main.js"></script>
+
+<!-- ✅ Энийг нэм — window функцуудыг HTML-с дуудах -->
+<script>
+  function startAR() { window.startAR && window.startAR(); }
+  function startVR() { window.startVR && window.startVR(); }
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="src/style.css">
+  <title>Document</title>
+</head>
+<body>
+  <div id="ar-start">
+  <h1>⬡ AR NETWORK<br>TOPOLOGY</h1>
+  <p>Сүлжээний 6 төхөөрөмжийг таны орчинд<br>Augmented Reality хэлбэрээр харуулна</p>
+  <button onclick="startAR()">📷 AR горим эхлүүлэх</button>
+  <button onclick="startVR()">🖥 3D горим (VR горим)</button>
+  <div id="ar-note">
+    WebXR AR шаардлага:<br>
+    Android Chrome + ARCore · iOS Safari 15.4+ (экспериментал)<br>
+    HTTPS холболт шаардлагатай
+  </div>
+  </div>
+ 
+<div id="popup">
+  <div id="popup-arrow"></div>
+  <div class="popup-head">
+    <span id="popup-icon">🔌</span>
+    <div>
+      <div id="popup-name">DEVICE</div>
+      <div id="popup-type">Network Device</div>
+    </div>
+    <div class="popup-close" onclick="closePanel()">✕</div>
+  </div>
+  <ul class="popup-list" id="popup-list"></ul>
+  <div id="popup-media"></div>
+</div>
+  <div id="scene-container"></div>
+  <script type="module" src="src/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+  <script>eruda.init();</script>
+</body>
+</html>
